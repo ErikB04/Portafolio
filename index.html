@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Erik Benitez — Desarrollador Backend. C#/.NET, Java/Spring Boot y Python. APIs REST, bases de datos y automatización."
+    />
+    <title>Erik Benitez — Backend Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="grid-bg" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="logo" href="#top" data-i18n="logo">ERIK.DEV</a>
+      <nav class="nav" aria-label="Principal">
+        <a href="#projects" data-i18n="nav.projects">Proyectos</a>
+        <a href="#experience" data-i18n="nav.experience">Experiencia</a>
+        <a href="#stack" data-i18n="nav.stack">Stack</a>
+        <a href="#contact" data-i18n="nav.contact">Contacto</a>
+      </nav>
+      <div class="header-actions">
+        <a class="pill" href="#contact" data-i18n="nav.open">● Open to Backend Roles</a>
+        <div class="lang" role="group" aria-label="Idioma">
+          <button type="button" class="lang-btn is-active" data-lang="es">ES</button>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+        </div>
+        <button class="menu-btn" type="button" aria-label="Menú" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow" data-i18n="hero.eyebrow">Backend / APIs / Automatización</p>
+          <h1 class="hero-name">Erik Benitez</h1>
+          <p class="hero-lead">
+            <strong data-i18n="hero.role">Desarrollador Backend.</strong>
+            <span data-i18n="hero.bio">
+              Experiencia profesional en C#/.NET y Python, y proyectos propios en Java.
+              APIs REST, lógica de negocio, SQL y automatización. Busco seguir creciendo
+              en los ecosistemas Java y .NET.
+            </span>
+          </p>
+          <p class="hero-meta">
+            <span>C# · .NET · Java · Spring Boot · Python · PostgreSQL</span>
+            <span class="dot" aria-hidden="true"></span>
+            <span data-i18n="hero.location">Buenos Aires</span>
+          </p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#projects" data-i18n="hero.cta1">Ver proyectos</a>
+            <a class="btn btn-ghost" href="#experience" data-i18n="hero.cta2">Ver experiencia</a>
+          </div>
+        </div>
+
+        <aside class="hero-visual" aria-label="Resumen técnico">
+          <div class="profile-card">
+            <div class="profile-card-head">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span class="profile-card-label" data-i18n="hero.card.label">Perfil</span>
+            </div>
+            <dl class="profile-list">
+              <div>
+                <dt data-i18n="hero.card.role">Rol</dt>
+                <dd>Backend Developer</dd>
+              </div>
+              <div>
+                <dt data-i18n="hero.card.focus">Enfoque</dt>
+                <dd>APIs · .NET · Java</dd>
+              </div>
+              <div>
+                <dt data-i18n="hero.card.stack">Core stack</dt>
+                <dd>C# · Python · PostgreSQL</dd>
+              </div>
+              <div>
+                <dt data-i18n="hero.card.status">Estado</dt>
+                <dd data-i18n="hero.card.open">Abierto a oportunidades</dd>
+              </div>
+            </dl>
+          </div>
+        </aside>
+      </section>
+
+      <section id="projects" class="section">
+        <div class="section-head">
+          <p class="section-label">01</p>
+          <h2 data-i18n="projects.title">Proyectos</h2>
+          <p class="section-lead" data-i18n="projects.lead">
+            Trabajo en producción y un producto propio full stack desplegado.
+          </p>
+        </div>
+
+        <article class="project featured reveal">
+          <div class="featured-layout">
+            <div class="project-media featured-media">
+              <img
+                src="assets/bankai.png"
+                alt="Bankai — sistema personal de planificación"
+                width="960"
+                height="540"
+                loading="lazy"
+              />
+            </div>
+            <div class="featured-body">
+              <div class="project-top">
+                <p class="section-label" data-i18n="projects.featured">Proyecto destacado</p>
+                <a
+                  class="live-link"
+                  href="https://benitezerik.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-i18n="projects.live"
+                  >Live → benitezerik.com</a
+                >
+              </div>
+              <h3>Bankai</h3>
+              <p class="project-summary" data-i18n="projects.bankai.summary">
+                Plataforma propia de gestión personal: tareas, hábitos, estudio, finanzas,
+                biblioteca y videojuegos.
+              </p>
+              <ul class="bullets" data-i18n-list="projects.bankai.bullets">
+                <li>Backend con Java 17 y Spring Boot: APIs REST, JPA/Hibernate, PostgreSQL, validación de DTOs y autenticación.</li>
+                <li>Frontend con React y TypeScript integrado a las APIs.</li>
+                <li>Módulos de gestión, importación desde Steam, carga de archivos y despliegue en producción.</li>
+              </ul>
+              <div class="tag-row" aria-label="Tecnologías">
+                <span>Java 17</span>
+                <span>Spring Boot</span>
+                <span>JPA/Hibernate</span>
+                <span>PostgreSQL</span>
+                <span>React</span>
+                <span>TypeScript</span>
+                <span>Git</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <div class="project-grid">
+          <article class="project reveal">
+            <div class="project-media">
+              <img
+                src="assets/ourclub.png"
+                alt="OurClub — solución integral para la gestión de clubes"
+                width="800"
+                height="450"
+                loading="lazy"
+              />
+            </div>
+            <p class="section-label" data-i18n="projects.production">Producción</p>
+            <h3>OurClub</h3>
+            <p data-i18n="projects.ourclub.summary">
+              Ecosistema de clubes: APIs backend, 2 apps web y 2 móviles. Mantenimiento y
+              evolución de funcionalidades en C#/.NET, React y React Native.
+            </p>
+            <div class="tag-row" aria-label="Tecnologías">
+              <span>C#</span>
+              <span>.NET</span>
+              <span>React</span>
+              <span>React Native</span>
+              <span>Expo</span>
+              <span>PostgreSQL</span>
+              <span>SQLite</span>
+            </div>
+          </article>
+          <article class="project reveal">
+            <div class="project-media project-media-logo">
+              <img
+                src="assets/gestion-seguros.png"
+                alt="Logo Gestión Seguros"
+                width="640"
+                height="360"
+                loading="lazy"
+              />
+            </div>
+            <p class="section-label" data-i18n="projects.automation">Automatización</p>
+            <h3 data-i18n="projects.equis.title">Bot de pólizas — Gestión Seguros</h3>
+            <p data-i18n="projects.equis.summary">
+              Bot en Python para automatizar la emisión de pólizas de caución: carga de
+              datos, integración con la plataforma y consulta con Prisma.
+            </p>
+            <div class="tag-row" aria-label="Tecnologías">
+              <span>Python</span>
+              <span>Prisma</span>
+              <span>Automatización</span>
+              <span>Integraciones</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="experience" class="section">
+        <div class="section-head">
+          <p class="section-label">02</p>
+          <h2 data-i18n="experience.title">Experiencia</h2>
+        </div>
+
+        <div class="jobs">
+          <article class="job reveal">
+            <div class="job-meta">
+              <div>
+                <h3>America Virtual</h3>
+                <p class="job-role" data-i18n="experience.av.role">Desarrollador Backend</p>
+              </div>
+              <p class="job-dates">2025 — <span data-i18n="experience.present">presente</span></p>
+            </div>
+            <ul class="bullets" data-i18n-list="experience.av.bullets">
+              <li>Desarrollo y mantenimiento de APIs y funcionalidades backend en C#/.NET.</li>
+              <li>Evolución de 4 aplicaciones OurClub: 2 web y 2 móviles (React / React Native + Expo).</li>
+              <li>Consultas y mantenimiento sobre PostgreSQL y SQLite.</li>
+              <li>Implementación de features y resolución de errores en todo el ecosistema.</li>
+            </ul>
+            <div class="tag-row" aria-label="Tecnologías">
+              <span>C#</span>
+              <span>.NET</span>
+              <span>React</span>
+              <span>React Native</span>
+              <span>PostgreSQL</span>
+              <span>SQLite</span>
+            </div>
+          </article>
+
+          <article class="job reveal">
+            <div class="job-meta">
+              <div>
+                <h3>EQUIS WEB / Gestión Seguros</h3>
+                <p class="job-role" data-i18n="experience.equis.role">Desarrollo / Automatización</p>
+              </div>
+              <p class="job-dates" data-i18n="experience.equis.dates">Experiencia profesional</p>
+            </div>
+            <ul class="bullets" data-i18n-list="experience.equis.bullets">
+              <li>Bot en Python para automatizar la emisión de pólizas de seguro de caución.</li>
+              <li>Automatización de carga y procesamiento de datos para la emisión.</li>
+              <li>Integración del bot con los sistemas de la plataforma.</li>
+              <li>Uso de Prisma para consulta y gestión de datos del proceso.</li>
+            </ul>
+            <div class="tag-row" aria-label="Tecnologías">
+              <span>Python</span>
+              <span>Prisma</span>
+              <span>Automatización</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="stack" class="section">
+        <div class="section-head">
+          <p class="section-label">03</p>
+          <h2 data-i18n="stack.title">Stack técnico</h2>
+        </div>
+        <div class="stack-groups">
+          <div class="stack-group reveal">
+            <h3 data-i18n="stack.lang">Lenguajes</h3>
+            <div class="tag-row">
+              <span>Java</span><span>C#</span><span>Python</span><span>Golang</span><span>JavaScript</span>
+            </div>
+          </div>
+          <div class="stack-group reveal">
+            <h3 data-i18n="stack.backend">Backend y APIs</h3>
+            <div class="tag-row">
+              <span>.NET</span><span>Spring Boot</span><span>Spring Web</span><span>REST APIs</span><span>Swagger</span>
+            </div>
+          </div>
+          <div class="stack-group reveal">
+            <h3 data-i18n="stack.db">Bases de datos</h3>
+            <div class="tag-row">
+              <span>PostgreSQL</span><span>SQLite</span><span>SQL</span><span>JDBC</span><span>JPA</span><span>Prisma</span>
+            </div>
+          </div>
+          <div class="stack-group reveal">
+            <h3 data-i18n="stack.front">Frontend / Mobile</h3>
+            <div class="tag-row">
+              <span>React</span><span>React Native</span><span>Angular</span>
+            </div>
+          </div>
+          <div class="stack-group reveal">
+            <h3 data-i18n="stack.tools">Herramientas</h3>
+            <div class="tag-row">
+              <span>Git</span><span>Docker</span><span>Postman</span><span>Obsidian</span>
+            </div>
+          </div>
+          <div class="stack-group reveal">
+            <h3 data-i18n="stack.edu">Formación</h3>
+            <p data-i18n="stack.edu.body">
+              Ingeniería en Sistemas (UAI) · Coderhouse · Educación IT · itSchool · AWS Cloud Foundations
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact">
+        <div class="section-head">
+          <p class="section-label">04</p>
+          <h2 data-i18n="contact.title">Hablemos</h2>
+          <p class="section-lead" data-i18n="contact.lead">
+            Abierto a roles backend (y full stack). Escribime por mail o LinkedIn.
+          </p>
+        </div>
+        <div class="contact-links">
+          <a href="mailto:erikbenitez832@gmail.com">email</a>
+          <a href="https://www.linkedin.com/in/erik-benitez-300478231" target="_blank" rel="noopener noreferrer">linkedin</a>
+          <a href="https://github.com/ErikB04" target="_blank" rel="noopener noreferrer">github</a>
+          <a href="tel:+541132743542">+54 11 3274-3542</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Erik Benitez — Backend Developer · Buenos Aires</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
