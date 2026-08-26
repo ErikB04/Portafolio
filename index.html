@@ -5,104 +5,186 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Erik Benitez — Desarrollador Backend. C#/.NET, Java/Spring Boot y Python. APIs REST, bases de datos y automatización."
+      content="Erik Benitez — Desarrollador Full Stack. C#/.NET, Java/Spring Boot, React y Python. APIs REST, web, mobile y automatización."
     />
-    <title>Erik Benitez — Backend Developer</title>
+    <title>Erik Benitez — Desarrollador Full Stack</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Sora:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <div class="grid-bg" aria-hidden="true"></div>
+    <div class="page-bg" aria-hidden="true">
+      <div class="page-bg__grid"></div>
+      <div class="page-bg__glow page-bg__glow--a"></div>
+      <div class="page-bg__glow page-bg__glow--b"></div>
+    </div>
 
-    <header class="site-header">
-      <a class="logo" href="#top" data-i18n="logo">ERIK.DEV</a>
-      <nav class="nav" aria-label="Principal">
-        <a href="#projects" data-i18n="nav.projects">Proyectos</a>
-        <a href="#experience" data-i18n="nav.experience">Experiencia</a>
-        <a href="#stack" data-i18n="nav.stack">Stack</a>
-        <a href="#contact" data-i18n="nav.contact">Contacto</a>
-      </nav>
-      <div class="header-actions">
-        <a class="pill" href="#contact" data-i18n="nav.open">● Open to Backend Roles</a>
-        <div class="lang" role="group" aria-label="Idioma">
-          <button type="button" class="lang-btn is-active" data-lang="es">ES</button>
-          <button type="button" class="lang-btn" data-lang="en">EN</button>
+    <div class="nav-wrap">
+      <header class="site-header">
+        <a class="logo" href="#top" data-i18n="logo">ERIK.DEV</a>
+
+        <nav class="nav" id="site-nav" aria-label="Principal">
+          <a href="#projects" data-i18n="nav.projects">Proyectos</a>
+          <a href="#experience" data-i18n="nav.experience">Experiencia</a>
+          <a href="#stack" data-i18n="nav.stack">Stack</a>
+          <a href="#certs" data-i18n="nav.certs">Certificados</a>
+          <a href="cv.html" data-i18n="nav.cv">CV</a>
+          <a href="#contact" data-i18n="nav.contact">Contacto</a>
+        </nav>
+
+        <div class="header-actions">
+          <a class="status-pill" href="#contact">
+            <span class="status-pill__dot" aria-hidden="true"></span>
+            <span data-i18n="nav.open">Abierto a roles Full Stack</span>
+          </a>
+          <div class="lang" role="group" aria-label="Idioma">
+            <button type="button" class="lang-btn is-active" data-lang="es">ES</button>
+            <button type="button" class="lang-btn" data-lang="en">EN</button>
+          </div>
+          <button
+            class="menu-btn"
+            type="button"
+            aria-label="Menú"
+            aria-controls="site-nav"
+            aria-expanded="false"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
         </div>
-        <button class="menu-btn" type="button" aria-label="Menú" aria-expanded="false">
-          <span></span><span></span>
-        </button>
-      </div>
-    </header>
+      </header>
+    </div>
 
     <main id="top">
       <section class="hero">
-        <div class="hero-copy">
-          <p class="eyebrow" data-i18n="hero.eyebrow">Backend / APIs / Automatización</p>
+        <div class="hero-copy reveal">
+          <div class="hero-identity">
+            <img
+              class="hero-photo"
+              src="assets/erik.jpg"
+              alt="Erik Benitez"
+              width="160"
+              height="160"
+              decoding="async"
+            />
+            <div class="hero-identity__text">
+              <p class="status-badge">
+                <span class="status-badge__dot" aria-hidden="true"></span>
+                <span data-i18n="nav.open">Abierto a roles Full Stack</span>
+              </p>
+              <p class="eyebrow" data-i18n="hero.eyebrow">Full Stack / APIs / Automatización</p>
+            </div>
+          </div>
           <h1 class="hero-name">Erik Benitez</h1>
-          <p class="hero-lead">
-            <strong data-i18n="hero.role">Desarrollador Backend.</strong>
-            <span data-i18n="hero.bio">
-              Experiencia profesional en C#/.NET y Python, y proyectos propios en Java.
-              APIs REST, lógica de negocio, SQL y automatización. Busco seguir creciendo
-              en los ecosistemas Java y .NET.
-            </span>
-          </p>
-          <p class="hero-meta">
-            <span>C# · .NET · Java · Spring Boot · Python · PostgreSQL</span>
-            <span class="dot" aria-hidden="true"></span>
-            <span data-i18n="hero.location">Buenos Aires</span>
+          <p class="hero-role" data-i18n="hero.role">Desarrollador Full Stack.</p>
+          <p class="hero-bio" data-i18n="hero.bio">
+            Experiencia profesional en C#/.NET y Python, y proyectos propios en Java. APIs REST,
+            web, mobile, SQL y automatización. Busco seguir creciendo en los ecosistemas Java y
+            .NET.
           </p>
           <div class="hero-cta">
             <a class="btn btn-primary" href="#projects" data-i18n="hero.cta1">Ver proyectos</a>
-            <a class="btn btn-ghost" href="#experience" data-i18n="hero.cta2">Ver experiencia</a>
+            <a class="btn btn-ghost" href="cv.html" data-i18n="hero.ctaCv">Ver CV</a>
+            <a class="btn btn-ghost" href="#contact" data-i18n="hero.cta3">Contactar</a>
           </div>
+          <ul class="hero-tech" aria-label="Stack principal">
+            <li>C#</li>
+            <li>.NET</li>
+            <li>Java</li>
+            <li>Spring Boot</li>
+            <li>Python</li>
+            <li>PostgreSQL</li>
+          </ul>
+          <p class="hero-location">
+            <span aria-hidden="true">◎</span>
+            <span data-i18n="hero.location">Buenos Aires</span>
+          </p>
         </div>
 
-        <aside class="hero-visual" aria-label="Resumen técnico">
-          <div class="profile-card">
-            <div class="profile-card-head">
-              <span class="status-dot" aria-hidden="true"></span>
-              <span class="profile-card-label" data-i18n="hero.card.label">Perfil</span>
+        <aside class="hero-visual reveal" aria-label="Resumen técnico">
+          <div class="arch" aria-hidden="true">
+            <span class="arch__node">CLIENT</span>
+            <span class="arch__line"></span>
+            <span class="arch__node arch__node--accent">API</span>
+            <span class="arch__line"></span>
+            <span class="arch__node">SERVICE</span>
+            <span class="arch__line"></span>
+            <span class="arch__node">DATABASE</span>
+          </div>
+          <div class="terminal">
+            <div class="terminal__bar">
+              <span class="terminal__dot terminal__dot--r"></span>
+              <span class="terminal__dot terminal__dot--y"></span>
+              <span class="terminal__dot terminal__dot--g"></span>
+              <span class="terminal__title">erik@fullstack — zsh</span>
             </div>
-            <dl class="profile-list">
-              <div>
-                <dt data-i18n="hero.card.role">Rol</dt>
-                <dd>Backend Developer</dd>
-              </div>
-              <div>
-                <dt data-i18n="hero.card.focus">Enfoque</dt>
-                <dd>APIs · .NET · Java</dd>
-              </div>
-              <div>
-                <dt data-i18n="hero.card.stack">Core stack</dt>
-                <dd>C# · Python · PostgreSQL</dd>
-              </div>
-              <div>
-                <dt data-i18n="hero.card.status">Estado</dt>
-                <dd data-i18n="hero.card.open">Abierto a oportunidades</dd>
-              </div>
-            </dl>
+            <div class="terminal__body">
+              <p class="terminal__line">
+                <span class="terminal__prompt">$</span>
+                <span class="terminal__cmd" data-typed="whoami">whoami</span>
+              </p>
+              <p class="terminal__line terminal__out">Erik Benitez</p>
+              <p class="terminal__line">
+                <span class="terminal__prompt">erik@fullstack:~$</span>
+                <span class="terminal__cmd" data-typed="./profile">./profile</span>
+              </p>
+              <pre class="terminal__tree"><code>Full Stack Developer
+├── C# / .NET
+├── Java / Spring
+├── React / RN
+└── PostgreSQL</code></pre>
+              <p class="terminal__line terminal__meta">
+                <span class="terminal__key">status:</span>
+                <span class="terminal__ok" data-i18n="hero.card.open">Abierto a oportunidades</span>
+              </p>
+              <p class="terminal__line terminal__meta">
+                <span class="terminal__key">location:</span>
+                <span data-i18n="hero.location">Buenos Aires</span>
+              </p>
+              <p class="terminal__line terminal__cursor-line">
+                <span class="terminal__prompt">erik@fullstack:~$</span>
+                <span class="terminal__cursor"></span>
+              </p>
+            </div>
           </div>
         </aside>
       </section>
 
+      <section class="metrics section-pad" aria-label="Métricas">
+        <div class="metrics__grid">
+          <article class="metric reveal">
+            <p class="metric__value" data-count="6">06</p>
+            <p class="metric__label" data-i18n="metrics.projects">PROJECTS</p>
+          </article>
+          <article class="metric reveal">
+            <p class="metric__value" data-count="25">25</p>
+            <p class="metric__label" data-i18n="metrics.tech">TECHNOLOGIES</p>
+          </article>
+          <article class="metric reveal">
+            <p class="metric__value" data-count="1">01</p>
+            <p class="metric__label" data-i18n="metrics.experience">EXPERIENCE</p>
+          </article>
+        </div>
+      </section>
+
       <section id="projects" class="section">
-        <div class="section-head">
-          <p class="section-label">01</p>
+        <div class="section-head reveal">
+          <p class="section-label">01 — <span data-i18n="projects.title">Proyectos</span></p>
           <h2 data-i18n="projects.title">Proyectos</h2>
           <p class="section-lead" data-i18n="projects.lead">
-            Trabajo en producción y un producto propio full stack desplegado.
+            Trabajo en producción, productos propios y proyectos web desplegados.
           </p>
         </div>
 
-        <article class="project featured reveal">
-          <div class="featured-layout">
-            <div class="project-media featured-media">
+        <article class="project project--featured reveal">
+          <div class="project__num" aria-hidden="true">01</div>
+          <div class="project__layout">
+            <div class="project__media">
               <img
                 src="assets/bankai.png"
                 alt="Bankai — sistema personal de planificación"
@@ -111,11 +193,11 @@
                 loading="lazy"
               />
             </div>
-            <div class="featured-body">
-              <div class="project-top">
-                <p class="section-label" data-i18n="projects.featured">Proyecto destacado</p>
+            <div class="project__body">
+              <div class="project__top">
+                <p class="project__badge" data-i18n="projects.featured">Proyecto destacado</p>
                 <a
-                  class="live-link"
+                  class="project__live"
                   href="https://benitezerik.com"
                   target="_blank"
                   rel="noopener noreferrer"
@@ -124,14 +206,20 @@
                 >
               </div>
               <h3>Bankai</h3>
-              <p class="project-summary" data-i18n="projects.bankai.summary">
+              <p class="project__summary" data-i18n="projects.bankai.summary">
                 Plataforma propia de gestión personal: tareas, hábitos, estudio, finanzas,
                 biblioteca y videojuegos.
               </p>
-              <ul class="bullets" data-i18n-list="projects.bankai.bullets">
-                <li>Backend con Java 17 y Spring Boot: APIs REST, JPA/Hibernate, PostgreSQL, validación de DTOs y autenticación.</li>
+              <ul class="bullets bullets--compact" data-i18n-list="projects.bankai.bullets">
+                <li>
+                  Backend con Java 17 y Spring Boot: APIs REST, JPA/Hibernate, PostgreSQL,
+                  validación de DTOs y autenticación.
+                </li>
                 <li>Frontend con React y TypeScript integrado a las APIs.</li>
-                <li>Módulos de gestión, importación desde Steam, carga de archivos y despliegue en producción.</li>
+                <li>
+                  Módulos de gestión, importación desde Steam, carga de archivos y despliegue en
+                  producción.
+                </li>
               </ul>
               <div class="tag-row" aria-label="Tecnologías">
                 <span>Java 17</span>
@@ -142,13 +230,50 @@
                 <span>TypeScript</span>
                 <span>Git</span>
               </div>
+              <a
+                class="project__cta"
+                href="https://benitezerik.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-i18n="projects.cta.live"
+                >Ver en vivo →</a
+              >
             </div>
           </div>
         </article>
 
         <div class="project-grid">
           <article class="project reveal">
-            <div class="project-media">
+            <div class="project__num" aria-hidden="true">02</div>
+            <div class="project__media project__media--mark">
+              <span class="project__mark" aria-hidden="true">GDE</span>
+            </div>
+            <p class="project__badge" data-i18n="projects.qa">QA / Testing</p>
+            <h3 data-i18n="projects.gdeba.title">GDEBA — Escritorio Único</h3>
+            <p data-i18n="projects.gdeba.summary">
+              Cliente de America Virtual: pruebas manuales y automatizadas sobre la plataforma de
+              Gestión Documental Electrónica de la Provincia de Buenos Aires, con foco en Escritorio
+              Único.
+            </p>
+            <div class="tag-row" aria-label="Tecnologías">
+              <span>QA Manual</span>
+              <span>Selenium</span>
+              <span>Testing</span>
+              <span>GDEBA</span>
+            </div>
+            <a
+              class="project__cta"
+              href="https://gdeba.gba.gob.ar/"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-i18n="projects.cta.site"
+              >Sitio oficial →</a
+            >
+          </article>
+
+          <article class="project reveal">
+            <div class="project__num" aria-hidden="true">03</div>
+            <div class="project__media">
               <img
                 src="assets/ourclub.png"
                 alt="OurClub — solución integral para la gestión de clubes"
@@ -157,11 +282,11 @@
                 loading="lazy"
               />
             </div>
-            <p class="section-label" data-i18n="projects.production">Producción</p>
+            <p class="project__badge" data-i18n="projects.production">Producción</p>
             <h3>OurClub</h3>
             <p data-i18n="projects.ourclub.summary">
-              Ecosistema de clubes: APIs backend, 2 apps web y 2 móviles. Mantenimiento y
-              evolución de funcionalidades en C#/.NET, React y React Native.
+              Cliente de America Virtual: ecosistema de clubes con APIs, 2 apps web y 2 móviles.
+              Mantenimiento y evolución en C#/.NET, React y React Native.
             </p>
             <div class="tag-row" aria-label="Tecnologías">
               <span>C#</span>
@@ -172,9 +297,19 @@
               <span>PostgreSQL</span>
               <span>SQLite</span>
             </div>
+            <a
+              class="project__cta"
+              href="https://ourclub.io/"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-i18n="projects.cta.site"
+              >Sitio oficial →</a
+            >
           </article>
+
           <article class="project reveal">
-            <div class="project-media project-media-logo">
+            <div class="project__num" aria-hidden="true">04</div>
+            <div class="project__media project__media--logo">
               <img
                 src="assets/gestion-seguros.png"
                 alt="Logo Gestión Seguros"
@@ -183,11 +318,11 @@
                 loading="lazy"
               />
             </div>
-            <p class="section-label" data-i18n="projects.automation">Automatización</p>
+            <p class="project__badge" data-i18n="projects.automation">Automatización</p>
             <h3 data-i18n="projects.equis.title">Bot de pólizas — Gestión Seguros</h3>
             <p data-i18n="projects.equis.summary">
-              Bot en Python para automatizar la emisión de pólizas de caución: carga de
-              datos, integración con la plataforma y consulta con Prisma.
+              Cliente de America Virtual: bot en Python para automatizar la emisión de pólizas de
+              caución, con integración a la plataforma y consulta con Prisma.
             </p>
             <div class="tag-row" aria-label="Tecnologías">
               <span>Python</span>
@@ -195,128 +330,387 @@
               <span>Automatización</span>
               <span>Integraciones</span>
             </div>
+            <a class="project__cta" href="#experience" data-i18n="projects.cta.exp"
+              >Ver experiencia →</a
+            >
+          </article>
+
+          <article class="project reveal">
+            <div class="project__num" aria-hidden="true">05</div>
+            <div class="project__media project__media--logo">
+              <img
+                src="assets/scout.png"
+                alt="Flor de lis — Grupo Scout Coronel Manuel Dorrego"
+                width="640"
+                height="360"
+                loading="lazy"
+              />
+            </div>
+            <p class="project__badge" data-i18n="projects.fullstack">Full stack</p>
+            <h3 data-i18n="projects.scout.title">Scout Dorrego</h3>
+            <p data-i18n="projects.scout.summary">
+              Plataforma web del Grupo Scout Coronel Manuel Dorrego: sitio institucional, muro de
+              mensajes, autenticación JWT y dashboards para dirigentes y jóvenes.
+            </p>
+            <div class="tag-row" aria-label="Tecnologías">
+              <span>Node.js</span>
+              <span>Express</span>
+              <span>PostgreSQL</span>
+              <span>JWT</span>
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+            </div>
+          </article>
+
+          <article class="project reveal">
+            <div class="project__num" aria-hidden="true">06</div>
+            <div class="project__media project__media--mark">
+              <span class="project__mark" aria-hidden="true">CZ</span>
+            </div>
+            <p class="project__badge" data-i18n="projects.web">Web</p>
+            <h3 data-i18n="projects.camila.title">Portfolio — Camila Zarate</h3>
+            <p data-i18n="projects.camila.summary">
+              Portfolio web para periodista deportiva: perfil, notas, hilos en X, videos embebidos y
+              contacto. Desplegado en Render.
+            </p>
+            <div class="tag-row" aria-label="Tecnologías">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+            </div>
+            <a
+              class="project__cta"
+              href="https://portafolio-bkwc.onrender.com/index.html"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-i18n="projects.cta.live"
+              >Ver en vivo →</a
+            >
           </article>
         </div>
       </section>
 
       <section id="experience" class="section">
-        <div class="section-head">
-          <p class="section-label">02</p>
+        <div class="section-head reveal">
+          <p class="section-label">02 — <span data-i18n="experience.title">Experiencia</span></p>
           <h2 data-i18n="experience.title">Experiencia</h2>
         </div>
 
-        <div class="jobs">
-          <article class="job reveal">
-            <div class="job-meta">
-              <div>
+        <ol class="timeline">
+          <li class="timeline__item reveal">
+            <div class="timeline__marker" aria-hidden="true"></div>
+            <article class="job">
+              <div class="job__meta">
+                <p class="job__dates">
+                  2025 — <span data-i18n="experience.present">presente</span>
+                </p>
                 <h3>America Virtual</h3>
-                <p class="job-role" data-i18n="experience.av.role">Desarrollador Backend</p>
+                <p class="job__role" data-i18n="experience.av.role">Desarrollador Full Stack</p>
               </div>
-              <p class="job-dates">2025 — <span data-i18n="experience.present">presente</span></p>
-            </div>
-            <ul class="bullets" data-i18n-list="experience.av.bullets">
-              <li>Desarrollo y mantenimiento de APIs y funcionalidades backend en C#/.NET.</li>
-              <li>Evolución de 4 aplicaciones OurClub: 2 web y 2 móviles (React / React Native + Expo).</li>
-              <li>Consultas y mantenimiento sobre PostgreSQL y SQLite.</li>
-              <li>Implementación de features y resolución de errores en todo el ecosistema.</li>
-            </ul>
-            <div class="tag-row" aria-label="Tecnologías">
-              <span>C#</span>
-              <span>.NET</span>
-              <span>React</span>
-              <span>React Native</span>
-              <span>PostgreSQL</span>
-              <span>SQLite</span>
-            </div>
-          </article>
-
-          <article class="job reveal">
-            <div class="job-meta">
-              <div>
-                <h3>EQUIS WEB / Gestión Seguros</h3>
-                <p class="job-role" data-i18n="experience.equis.role">Desarrollo / Automatización</p>
+              <ul class="bullets bullets--job" data-i18n-list="experience.av.bullets">
+                <li>
+                  Desarrollo full stack para clientes de America Virtual: OurClub, GDEBA y Gestión
+                  Seguros (EQUIS).
+                </li>
+                <li>
+                  <a href="https://ourclub.io/" target="_blank" rel="noopener noreferrer"
+                    >OurClub</a
+                  >: APIs y features en C#/.NET; evolución de 2 apps web y 2 móviles (React / React
+                  Native + Expo) con PostgreSQL y SQLite.
+                </li>
+                <li>
+                  <a
+                    href="https://gdeba.gba.gob.ar/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >GDEBA</a
+                  >: QA manual y automation sobre Escritorio Único (acceso, datos personales,
+                  licencias, usuarios, reparticiones y sectores).
+                </li>
+                <li>
+                  Gestión Seguros: bot en Python para automatizar emisión de pólizas de caución e
+                  integración con la plataforma (Prisma).
+                </li>
+              </ul>
+              <div class="tag-row" aria-label="Tecnologías">
+                <span>C#</span>
+                <span>.NET</span>
+                <span>React</span>
+                <span>React Native</span>
+                <span>Python</span>
+                <span>Selenium</span>
+                <span>QA</span>
+                <span>PostgreSQL</span>
               </div>
-              <p class="job-dates" data-i18n="experience.equis.dates">Experiencia profesional</p>
-            </div>
-            <ul class="bullets" data-i18n-list="experience.equis.bullets">
-              <li>Bot en Python para automatizar la emisión de pólizas de seguro de caución.</li>
-              <li>Automatización de carga y procesamiento de datos para la emisión.</li>
-              <li>Integración del bot con los sistemas de la plataforma.</li>
-              <li>Uso de Prisma para consulta y gestión de datos del proceso.</li>
-            </ul>
-            <div class="tag-row" aria-label="Tecnologías">
-              <span>Python</span>
-              <span>Prisma</span>
-              <span>Automatización</span>
-            </div>
-          </article>
-        </div>
+            </article>
+          </li>
+        </ol>
       </section>
 
       <section id="stack" class="section">
-        <div class="section-head">
-          <p class="section-label">03</p>
+        <div class="section-head reveal">
+          <p class="section-label">03 — <span data-i18n="stack.title">Stack técnico</span></p>
           <h2 data-i18n="stack.title">Stack técnico</h2>
         </div>
+
         <div class="stack-groups">
           <div class="stack-group reveal">
             <h3 data-i18n="stack.lang">Lenguajes</h3>
             <div class="tag-row">
-              <span>Java</span><span>C#</span><span>Python</span><span>Golang</span><span>JavaScript</span>
+              <span>Java</span>
+              <span>C#</span>
+              <span>Python</span>
+              <span>Golang</span>
+              <span>JavaScript</span>
             </div>
           </div>
           <div class="stack-group reveal">
             <h3 data-i18n="stack.backend">Backend y APIs</h3>
             <div class="tag-row">
-              <span>.NET</span><span>Spring Boot</span><span>Spring Web</span><span>REST APIs</span><span>Swagger</span>
+              <span>.NET</span>
+              <span>Spring Boot</span>
+              <span>Spring Web</span>
+              <span>Node.js</span>
+              <span>Express</span>
+              <span>REST APIs</span>
+              <span>Swagger</span>
             </div>
           </div>
           <div class="stack-group reveal">
             <h3 data-i18n="stack.db">Bases de datos</h3>
             <div class="tag-row">
-              <span>PostgreSQL</span><span>SQLite</span><span>SQL</span><span>JDBC</span><span>JPA</span><span>Prisma</span>
+              <span>PostgreSQL</span>
+              <span>SQLite</span>
+              <span>SQL</span>
+              <span>JDBC</span>
+              <span>JPA</span>
+              <span>Prisma</span>
             </div>
           </div>
           <div class="stack-group reveal">
             <h3 data-i18n="stack.front">Frontend / Mobile</h3>
             <div class="tag-row">
-              <span>React</span><span>React Native</span><span>Angular</span>
+              <span>React</span>
+              <span>React Native</span>
+              <span>Angular</span>
             </div>
           </div>
           <div class="stack-group reveal">
             <h3 data-i18n="stack.tools">Herramientas</h3>
             <div class="tag-row">
-              <span>Git</span><span>Docker</span><span>Postman</span><span>Obsidian</span>
+              <span>Git</span>
+              <span>Docker</span>
+              <span>Postman</span>
+              <span>Selenium</span>
+              <span>Obsidian</span>
             </div>
           </div>
-          <div class="stack-group reveal">
+          <div class="stack-group stack-group--edu reveal">
             <h3 data-i18n="stack.edu">Formación</h3>
             <p data-i18n="stack.edu.body">
-              Ingeniería en Sistemas (UAI) · Coderhouse · Educación IT · itSchool · AWS Cloud Foundations
+              Ingeniería en Sistemas (UAI) · Coderhouse · Educación IT · itSchool · AWS Cloud
+              Foundations
             </p>
           </div>
         </div>
       </section>
 
-      <section id="contact" class="section contact">
-        <div class="section-head">
-          <p class="section-label">04</p>
-          <h2 data-i18n="contact.title">Hablemos</h2>
-          <p class="section-lead" data-i18n="contact.lead">
-            Abierto a roles backend (y full stack). Escribime por mail o LinkedIn.
+      <section id="certs" class="section section-pad">
+        <div class="section-head reveal">
+          <p class="section-label">04 — <span data-i18n="certs.title">Certificados</span></p>
+          <h2 data-i18n="certs.title">Certificados</h2>
+          <p class="section-lead" data-i18n="certs.lead">
+            Formación complementaria con evidencia verificable.
           </p>
         </div>
-        <div class="contact-links">
-          <a href="mailto:erikbenitez832@gmail.com">email</a>
-          <a href="https://www.linkedin.com/in/erik-benitez-300478231" target="_blank" rel="noopener noreferrer">linkedin</a>
-          <a href="https://github.com/ErikB04" target="_blank" rel="noopener noreferrer">github</a>
-          <a href="tel:+541132743542">+54 11 3274-3542</a>
+
+        <div class="certs-grid">
+          <a
+            class="cert-card cert-card--pdf reveal"
+            href="assets/certs/aws-cloud-foundations.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <div class="cert-card__pdf" aria-hidden="true">
+              <span class="cert-card__pdf-badge">PDF</span>
+              <span class="cert-card__pdf-brand">AWS Academy</span>
+            </div>
+            <div class="cert-card__body">
+              <p class="cert-card__org">Amazon Web Services</p>
+              <h3 data-i18n="certs.aws.title">Cloud Foundations</h3>
+              <p class="cert-card__meta" data-i18n="certs.aws.meta">
+                AWS Academy Graduate · Training Badge
+              </p>
+            </div>
+          </a>
+
+          <a
+            class="cert-card reveal"
+            href="assets/certs/itschool-java.png"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <img
+              src="assets/certs/itschool-java.png"
+              alt="Certificado Java — iTSCHOOL"
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="cert-card__body">
+              <p class="cert-card__org">iTSCHOOL</p>
+              <h3 data-i18n="certs.java.title">Java</h3>
+              <p class="cert-card__meta" data-i18n="certs.java.meta">Aprobado · Grupo Kelsoft</p>
+            </div>
+          </a>
+
+          <a
+            class="cert-card reveal"
+            href="assets/certs/educacionit-sql.png"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <img
+              src="assets/certs/educacionit-sql.png"
+              alt="Certificado SQL — EducaciónIT"
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="cert-card__body">
+              <p class="cert-card__org">EducaciónIT</p>
+              <h3 data-i18n="certs.sql.title">Introducción a Bases de Datos y SQL</h3>
+              <p class="cert-card__meta" data-i18n="certs.sql.meta">Mayo 2024 · 18 h</p>
+            </div>
+          </a>
+
+          <a
+            class="cert-card reveal"
+            href="assets/certs/educacionit-selenium.png"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <img
+              src="assets/certs/educacionit-selenium.png"
+              alt="Certificado Selenium — EducaciónIT"
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="cert-card__body">
+              <p class="cert-card__org">EducaciónIT</p>
+              <h3 data-i18n="certs.selenium.title">Testing Automation con Selenium</h3>
+              <p class="cert-card__meta" data-i18n="certs.selenium.meta">Marzo 2024 · 18 h</p>
+            </div>
+          </a>
+
+          <a
+            class="cert-card reveal"
+            href="assets/certs/coderhouse-qa-manual.png"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <img
+              src="assets/certs/coderhouse-qa-manual.png"
+              alt="Certificado Testing QA Manual — Coderhouse"
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="cert-card__body">
+              <p class="cert-card__org">Coderhouse</p>
+              <h3 data-i18n="certs.qa.title">Testing QA Manual</h3>
+              <p class="cert-card__meta" data-i18n="certs.qa.meta">Enero 2024 · 26 h</p>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact">
+        <div class="contact__panel reveal">
+          <p class="section-label">05 — <span data-i18n="contact.title">Hablemos</span></p>
+          <h2 class="contact__headline">
+            <span data-i18n="contact.headline1">LET'S BUILD</span><br />
+            <span class="contact__headline-accent" data-i18n="contact.headline2">SOMETHING.</span>
+          </h2>
+          <p class="section-lead" data-i18n="contact.lead">
+            Abierto a roles Full Stack. Escribime por mail o LinkedIn, o descargá el CV.
+          </p>
+
+          <div class="contact__actions">
+            <a class="btn btn-primary" href="mailto:erikbenitez832@gmail.com" data-i18n="contact.cta"
+              >Escribime</a
+            >
+            <a class="btn btn-ghost" href="cv.html" data-i18n="contact.cv">Ver CV</a>
+            <button
+              type="button"
+              class="btn btn-ghost copy-email"
+              data-email="erikbenitez832@gmail.com"
+              aria-live="polite"
+            >
+              <span class="copy-email__default" data-i18n="contact.copy">Copiar email</span>
+              <span class="copy-email__done" hidden data-i18n="contact.copied">Email copied!</span>
+            </button>
+          </div>
+
+          <ul class="contact-links">
+            <li>
+              <a href="mailto:erikbenitez832@gmail.com">
+                <span class="contact-links__label">email</span>
+                <span class="contact-links__value">erikbenitez832@gmail.com</span>
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://www.linkedin.com/in/erik-benitez-300478231"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="contact-links__label">linkedin</span>
+                <span class="contact-links__value">/erik-benitez</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/ErikB04" target="_blank" rel="noopener noreferrer">
+                <span class="contact-links__label">github</span>
+                <span class="contact-links__value">@ErikB04</span>
+              </a>
+            </li>
+            <li>
+              <a href="tel:+541132743542">
+                <span class="contact-links__label">tel</span>
+                <span class="contact-links__value">+54 11 3274-3542</span>
+              </a>
+            </li>
+          </ul>
         </div>
       </section>
     </main>
 
     <footer class="site-footer">
-      <p>Erik Benitez — Backend Developer · Buenos Aires</p>
+      <div class="site-footer__inner">
+        <p class="site-footer__brand">Erik Benitez — Desarrollador Full Stack</p>
+        <p class="site-footer__meta">
+          <span>© <span id="year">2026</span></span>
+          <span class="site-footer__sep" aria-hidden="true">·</span>
+          <span data-i18n="hero.location">Buenos Aires</span>
+          <span class="site-footer__sep" aria-hidden="true">·</span>
+          <span class="site-footer__tech">built with html · css · js</span>
+        </p>
+        <nav class="site-footer__links" aria-label="Footer">
+          <a
+            href="https://github.com/ErikB04"
+            target="_blank"
+            rel="noopener noreferrer"
+            >GitHub</a
+          >
+          <a
+            href="https://www.linkedin.com/in/erik-benitez-300478231"
+            target="_blank"
+            rel="noopener noreferrer"
+            >LinkedIn</a
+          >
+          <a href="mailto:erikbenitez832@gmail.com">Email</a>
+          <a href="cv.html">CV</a>
+        </nav>
+      </div>
     </footer>
 
     <script src="script.js"></script>

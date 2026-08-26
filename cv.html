@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="CV — Erik Benitez, Desarrollador Full Stack. C#/.NET, Java/Spring Boot, React, Python."
+    />
+    <title>CV — Erik Benitez</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Sora:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <style>
+      .cv-page {
+        max-width: 820px;
+        margin: 0 auto;
+        padding: 96px 24px 64px;
+      }
+
+      .cv-toolbar {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        align-items: center;
+        justify-content: space-between;
+        margin-bottom: 28px;
+      }
+
+      .cv-toolbar__actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+      }
+
+      .cv-sheet {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: var(--radius);
+        padding: 36px 32px;
+        box-shadow: var(--shadow);
+      }
+
+      .cv-header {
+        display: grid;
+        gap: 8px;
+        padding-bottom: 20px;
+        border-bottom: 1px solid var(--border);
+        margin-bottom: 24px;
+      }
+
+      .cv-header h1 {
+        margin: 0;
+        font-size: 1.85rem;
+        letter-spacing: -0.03em;
+      }
+
+      .cv-header__role {
+        margin: 0;
+        color: var(--accent);
+        font-weight: 600;
+      }
+
+      .cv-header__meta {
+        margin: 0;
+        color: var(--muted);
+        font-size: 0.9rem;
+        line-height: 1.7;
+      }
+
+      .cv-header__meta a {
+        color: var(--text);
+        text-decoration: underline;
+        text-underline-offset: 3px;
+      }
+
+      .cv-section {
+        margin-bottom: 22px;
+      }
+
+      .cv-section h2 {
+        margin: 0 0 10px;
+        font-size: 0.78rem;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: var(--muted-2);
+      }
+
+      .cv-section p {
+        margin: 0;
+        color: var(--muted);
+      }
+
+      .cv-job {
+        margin-bottom: 16px;
+      }
+
+      .cv-job__top {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 6px 16px;
+        margin-bottom: 6px;
+      }
+
+      .cv-job__top h3 {
+        margin: 0;
+        font-size: 1rem;
+      }
+
+      .cv-job__role {
+        margin: 0;
+        color: var(--accent);
+        font-size: 0.92rem;
+        font-weight: 500;
+      }
+
+      .cv-job__dates {
+        margin: 0;
+        color: var(--muted-2);
+        font-family: var(--font-mono);
+        font-size: 0.8rem;
+      }
+
+      .cv-job ul {
+        margin: 8px 0 0;
+        padding-left: 1.1rem;
+        color: var(--muted);
+      }
+
+      .cv-job li {
+        margin-bottom: 4px;
+      }
+
+      .cv-tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+      }
+
+      .cv-tags span {
+        border: 1px solid var(--border);
+        border-radius: 999px;
+        padding: 4px 10px;
+        font-size: 0.78rem;
+        color: var(--muted);
+      }
+
+      @media print {
+        .page-bg,
+        .nav-wrap,
+        .cv-toolbar {
+          display: none !important;
+        }
+
+        body {
+          background: #fff;
+          color: #111;
+        }
+
+        .cv-page {
+          padding: 0;
+          max-width: none;
+        }
+
+        .cv-sheet {
+          border: none;
+          box-shadow: none;
+          padding: 0;
+          background: #fff;
+        }
+
+        .cv-header__role,
+        .cv-job__role {
+          color: #1d4ed8;
+        }
+
+        .cv-header__meta,
+        .cv-section p,
+        .cv-job ul,
+        .cv-tags span {
+          color: #333;
+        }
+
+        .cv-header__meta a {
+          color: #111;
+          text-decoration: none;
+        }
+
+        .cv-section h2,
+        .cv-job__dates {
+          color: #555;
+        }
+      }
+
+      @media (max-width: 640px) {
+        .cv-page {
+          padding-top: 88px;
+        }
+
+        .cv-sheet {
+          padding: 24px 18px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="page-bg" aria-hidden="true">
+      <div class="page-bg__grid"></div>
+      <div class="page-bg__glow page-bg__glow--a"></div>
+      <div class="page-bg__glow page-bg__glow--b"></div>
+    </div>
+
+    <div class="nav-wrap">
+      <header class="site-header">
+        <a class="logo" href="index.html">ERIK.DEV</a>
+        <nav class="nav" aria-label="Principal">
+          <a href="index.html#projects">Proyectos</a>
+          <a href="index.html#experience">Experiencia</a>
+          <a href="index.html#contact">Contacto</a>
+        </nav>
+        <div class="header-actions">
+          <a class="btn btn-ghost" href="index.html">← Portfolio</a>
+        </div>
+      </header>
+    </div>
+
+    <main class="cv-page">
+      <div class="cv-toolbar">
+        <p class="eyebrow" style="margin: 0">Curriculum vitae</p>
+        <div class="cv-toolbar__actions">
+          <button type="button" class="btn btn-primary" onclick="window.print()">
+            Imprimir / PDF
+          </button>
+          <a class="btn btn-ghost" href="mailto:erikbenitez832@gmail.com">Email</a>
+        </div>
+      </div>
+
+      <article class="cv-sheet">
+        <header class="cv-header">
+          <h1>Erik Benitez</h1>
+          <p class="cv-header__role">Desarrollador Full Stack</p>
+          <p class="cv-header__meta">
+            Buenos Aires, Argentina<br />
+            <a href="mailto:erikbenitez832@gmail.com">erikbenitez832@gmail.com</a>
+            ·
+            <a href="tel:+541132743542">+54 11 3274-3542</a><br />
+            <a
+              href="https://www.linkedin.com/in/erik-benitez-300478231"
+              target="_blank"
+              rel="noopener noreferrer"
+              >LinkedIn</a
+            >
+            ·
+            <a href="https://github.com/ErikB04" target="_blank" rel="noopener noreferrer"
+              >GitHub @ErikB04</a
+            >
+            ·
+            <a href="https://benitezerik.com" target="_blank" rel="noopener noreferrer"
+              >benitezerik.com</a
+            >
+          </p>
+        </header>
+
+        <section class="cv-section">
+          <h2>Perfil</h2>
+          <p>
+            Desarrollador Full Stack con experiencia profesional en C#/.NET, React / React Native y
+            Python, y proyectos propios en Java / Spring Boot. Diseño e implemento APIs REST, apps
+            web y mobile, y automatizaciones. Busco roles full stack con foco en Java y .NET.
+          </p>
+        </section>
+
+        <section class="cv-section">
+          <h2>Experiencia</h2>
+
+          <div class="cv-job">
+            <div class="cv-job__top">
+              <div>
+                <h3>America Virtual</h3>
+                <p class="cv-job__role">Desarrollador Full Stack</p>
+              </div>
+              <p class="cv-job__dates">2025 — presente</p>
+            </div>
+            <ul>
+              <li>
+                Desarrollo full stack para clientes de America Virtual: OurClub, GDEBA y Gestión
+                Seguros (EQUIS).
+              </li>
+              <li>
+                <a href="https://ourclub.io/" target="_blank" rel="noopener noreferrer">OurClub</a>:
+                APIs y features en C#/.NET; evolución de 2 apps web y 2 móviles (React / React Native
+                + Expo) con PostgreSQL y SQLite.
+              </li>
+              <li>
+                <a href="https://gdeba.gba.gob.ar/" target="_blank" rel="noopener noreferrer"
+                  >GDEBA</a
+                >: QA manual y automation sobre Escritorio Único (acceso, datos personales,
+                licencias, usuarios, reparticiones y sectores).
+              </li>
+              <li>
+                Gestión Seguros: bot en Python para automatizar emisión de pólizas de caución e
+                integración con la plataforma (Prisma).
+              </li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="cv-section">
+          <h2>Proyectos destacados</h2>
+          <div class="cv-job">
+            <h3>Bankai</h3>
+            <p>
+              Plataforma de gestión personal (Java 17, Spring Boot, React, PostgreSQL): APIs REST,
+              autenticación, módulos de tareas/hábitos/finanzas y despliegue en producción.
+            </p>
+          </div>
+          <div class="cv-job">
+            <h3>
+              GDEBA —
+              <a href="https://gdeba.gba.gob.ar/" target="_blank" rel="noopener noreferrer"
+                >gdeba.gba.gob.ar</a
+              >
+            </h3>
+            <p>
+              Cliente America Virtual: QA manual y automation sobre Escritorio Único de la plataforma
+              de Gestión Documental Electrónica de la Provincia de Buenos Aires.
+            </p>
+          </div>
+          <div class="cv-job">
+            <h3>
+              OurClub —
+              <a href="https://ourclub.io/" target="_blank" rel="noopener noreferrer">ourclub.io</a>
+            </h3>
+            <p>
+              Cliente America Virtual: ecosistema de clubes (APIs C#/.NET, 2 web y 2 móviles React /
+              React Native).
+            </p>
+          </div>
+          <div class="cv-job">
+            <h3>Bot de pólizas — Gestión Seguros</h3>
+            <p>
+              Cliente America Virtual: automatización en Python de emisión de pólizas de caución e
+              integración con la plataforma.
+            </p>
+          </div>
+          <div class="cv-job">
+            <h3>Scout Dorrego</h3>
+            <p>
+              Plataforma web institucional con muro, autenticación JWT y dashboards para dirigentes
+              y jóvenes.
+            </p>
+          </div>
+        </section>
+
+        <section class="cv-section">
+          <h2>Stack</h2>
+          <div class="cv-tags">
+            <span>C#</span>
+            <span>.NET</span>
+            <span>Java</span>
+            <span>Spring Boot</span>
+            <span>Python</span>
+            <span>React</span>
+            <span>TypeScript</span>
+            <span>React Native</span>
+            <span>PostgreSQL</span>
+            <span>SQLite</span>
+            <span>APIs REST</span>
+            <span>Selenium</span>
+            <span>QA</span>
+            <span>Git</span>
+          </div>
+        </section>
+
+        <section class="cv-section">
+          <h2>Certificados</h2>
+          <ul>
+            <li>
+              <strong>AWS Academy Cloud Foundations</strong> — Amazon Web Services (Training Badge)
+              (<a href="assets/certs/aws-cloud-foundations.pdf" target="_blank" rel="noopener noreferrer">ver PDF</a>)
+            </li>
+            <li>
+              <strong>Java</strong> — iTSCHOOL / Grupo Kelsoft
+              (<a href="assets/certs/itschool-java.png" target="_blank" rel="noopener noreferrer">ver</a>)
+            </li>
+            <li>
+              <strong>Introducción a Bases de Datos y SQL</strong> — EducaciónIT, mayo 2024 (18 h)
+              (<a href="assets/certs/educacionit-sql.png" target="_blank" rel="noopener noreferrer">ver</a>)
+            </li>
+            <li>
+              <strong>Testing Automation con Selenium</strong> — EducaciónIT, marzo 2024 (18 h)
+              (<a href="assets/certs/educacionit-selenium.png" target="_blank" rel="noopener noreferrer">ver</a>)
+            </li>
+            <li>
+              <strong>Testing QA Manual</strong> — Coderhouse, enero 2024 (26 h)
+              (<a href="assets/certs/coderhouse-qa-manual.png" target="_blank" rel="noopener noreferrer">ver</a>)
+            </li>
+          </ul>
+        </section>
+
+        <section class="cv-section">
+          <h2>Formación</h2>
+          <p>
+            Ingeniería en Sistemas (UAI) · Coderhouse · Educación IT · itSchool · AWS Cloud
+            Foundations
+          </p>
+        </section>
+      </article>
+    </main>
+  </body>
+</html>
